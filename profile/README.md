@@ -6,8 +6,9 @@ later, and keep every capability under control.**
 Unicity AOS is the operating system for agents you can compose and operate as
 your own. It brings together the Community Edition CLI, HTTP API,
 distributions, first-party capsules, provider and model experience, and
-Unicity Audit. Each capability has an explicit boundary, so the system can
-grow without becoming a single opaque agent application.
+Unicity Audit on the Unicity blockchain. Each capability has an explicit
+boundary, so the system can grow without becoming a single opaque agent
+application.
 
 ## The model
 
@@ -17,8 +18,9 @@ grow without becoming a single opaque agent application.
   interface without forking the operating system.
 - **Keep authority explicit.** Capabilities are scoped to the work at hand;
   helpers receive only the access they need.
-- **Keep sensitive work accountable.** Unicity Audit provides a durable record
-  for the actions that matter.
+- **Keep sensitive work accountable.** Unicity Audit anchors the actions that
+  matter on the Unicity blockchain; it is separate from Astrid Runtime's local
+  enforcement records.
 
 ## Start here
 
