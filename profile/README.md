@@ -10,6 +10,10 @@ Unicity Audit on the Unicity blockchain. Each capability has an explicit
 boundary, so the system can grow without becoming a single opaque agent
 application.
 
+## Links
+- Website: https://www.unicity.ai — The Operating System for Autonomous AI
+- Parent platform: https://unicity.network — Unicity Protocol and AgentSphere
+
 ## The model
 
 - **Build from sealed parts.** Models, tools, memory, skills, and frontends are
